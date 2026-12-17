@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Primeiro imóvel em 5 passos</title>
-<meta name="claude:search" content="Página informativa em português com cinco passos para comprar o primeiro imóvel: organizar as contas, simular o financiamento, separar documentos, conferir o imóvel e registrar no cartório. Tem uma ilustração de casa, faixas azuis e amarelas e uma lista de custos além do preço. Parece um guia rápido de imobiliária.">
+<meta name="claude:search" content="Página informativa em português com cinco passos para comprar o primeiro imóvel: organizar as contas, simular o financiamento, separar documentos, conferir o imóvel e registrar no cartório. Tem o logo da imobiliária, uma ilustração de casa, faixas azul-marinho e dourado e uma lista de custos além do preço. Parece um guia rápido de imobiliária.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1530);--ink:light-dark(#14213d,#eef2ff);--soft:light-dark(#4a5677,#b9c3e3);--blue:#1d3f8f;--sky:light-dark(#e3ecff,#18244a);--sun:#ffc83d;--line:light-dark(#d5def2,#2a3866)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1a2b);--ink:light-dark(#0e2236,#eef5fa);--soft:light-dark(#46586a,#b5c6d4);--blue:#0e314f;--sky:light-dark(#e4f1f3,#14304a);--sun:#d4a85c;--line:light-dark(#d3e1e6,#24425e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
@@ -16,8 +16,9 @@ h1,h2{font-family:"Playfair Display",Georgia,serif;line-height:1.08;margin:0}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
 header{background:var(--blue);color:#fff}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:48px}
+.logo{display:inline-grid;place-items:center;background:#fff;border-radius:20px;padding:10px;margin-bottom:22px}.logo img{width:88px;height:auto;display:block}footer .logo img{width:64px}
 .hero h1{font-size:clamp(34px,5.2vw,52px)}
-.hero p{font-size:17px;max-width:34em;color:#dbe5ff;margin:18px 0 0}
+.hero p{font-size:17px;max-width:34em;color:#d6e4ee;margin:18px 0 0}
 .hero b{color:var(--sun)}
 .hero svg{width:100%;height:auto;display:block}
 @media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);padding-block:32px}.hero svg{max-width:420px;margin:0 auto}}
@@ -35,8 +36,8 @@ li p{margin:0;color:var(--soft);max-width:62ch}
 .chips li::before{content:none}
 footer{background:var(--blue);color:#fff;padding-block:40px}
 footer h2{font-size:clamp(26px,3.6vw,36px)}
-footer p{color:#dbe5ff;margin:10px 0 0}
-footer small{display:block;margin-top:24px;color:#b9c7ee;font-size:13px}
+footer p{color:#d6e4ee;margin:10px 0 0}
+footer small{display:block;margin-top:24px;color:#a9c0d2;font-size:13px}
 @media(max-width:520px){li{grid-template-columns:minmax(0,1fr);gap:12px}li::before{width:56px;height:56px;font-size:34px}}
 </style>
 </head>
@@ -44,22 +45,23 @@ footer small{display:block;margin-top:24px;color:#b9c7ee;font-size:13px}
 <header>
  <div class="wrap hero">
   <div>
+   <div class="logo"><img src="logo.png" alt="Logo da imobiliária"></div>
    <h1>Seu primeiro imóvel em 5 passos</h1>
    <p>Comprar a casa própria parece complicado. Com ordem, fica simples. Veja o caminho do <b>planejamento</b> até a <b>chave na mão</b>.</p>
   </div>
   <svg viewBox="0 0 400 300" role="img" aria-label="Ilustração de uma casa com a porta aberta e o sol ao fundo">
-   <circle cx="320" cy="70" r="38" fill="#ffc83d"/>
-   <rect x="0" y="250" width="400" height="50" fill="#16326f"/>
+   <circle cx="320" cy="70" r="38" fill="#d4a85c"/>
+   <rect x="0" y="250" width="400" height="50" fill="#0a2740"/>
    <rect x="90" y="140" width="220" height="115" fill="#ffffff"/>
-   <polygon points="70,148 200,52 330,148" fill="#ff6b4a"/>
-   <rect x="255" y="70" width="26" height="50" fill="#ff6b4a"/>
-   <rect x="178" y="180" width="46" height="75" rx="4" fill="#ffc83d"/>
+   <polygon points="70,148 200,52 330,148" fill="#207c8b"/>
+   <rect x="255" y="70" width="26" height="50" fill="#207c8b"/>
+   <rect x="178" y="180" width="46" height="75" rx="4" fill="#d4a85c"/>
    <circle cx="214" cy="220" r="4" fill="#14213d"/>
-   <rect x="112" y="170" width="44" height="40" rx="4" fill="#9cc0ff"/>
-   <rect x="244" y="170" width="44" height="40" rx="4" fill="#9cc0ff"/>
+   <rect x="112" y="170" width="44" height="40" rx="4" fill="#9fd0d8"/>
+   <rect x="244" y="170" width="44" height="40" rx="4" fill="#9fd0d8"/>
    <line x1="134" y1="170" x2="134" y2="210" stroke="#fff" stroke-width="4"/>
    <line x1="266" y1="170" x2="266" y2="210" stroke="#fff" stroke-width="4"/>
-   <g transform="translate(300 222) rotate(-20)"><circle r="16" fill="none" stroke="#ffc83d" stroke-width="7"/><rect x="14" y="-4" width="46" height="8" fill="#ffc83d"/><rect x="46" y="4" width="7" height="10" fill="#ffc83d"/><rect x="34" y="4" width="7" height="8" fill="#ffc83d"/></g>
+   <g transform="translate(300 222) rotate(-20)"><circle r="16" fill="none" stroke="#d4a85c" stroke-width="7"/><rect x="14" y="-4" width="46" height="8" fill="#d4a85c"/><rect x="46" y="4" width="7" height="10" fill="#d4a85c"/><rect x="34" y="4" width="7" height="8" fill="#d4a85c"/></g>
   </svg>
  </div>
 </header>
@@ -82,6 +84,7 @@ footer small{display:block;margin-top:24px;color:#b9c7ee;font-size:13px}
 
 <footer>
  <div class="wrap">
+  <div class="logo"><img src="logo.png" alt="Logo da imobiliária"></div>
   <h2>Ficou com dúvida?</h2>
   <p>Converse com uma corretora de imóveis de confiança antes de assinar qualquer coisa.</p>
   <small>Conteúdo informativo. Regras e custos mudam de cidade para cidade e de banco para banco.</small>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Carrossel casa de esquina</title>
-<meta name="claude:search" content="Carrossel de Instagram com seis telas para vender uma casa de esquina no lado mar de Tramandaí por R$ 210 mil, com fotos reais da fachada, sala, dormitórios, cozinha, banheiro, garagem e pátio. Faixas azul-marinho com detalhes dourados, logo da imobiliária e convite para o WhatsApp. Telas lado a lado para rolar.">
+<meta name="claude:search" content="Carrossel de Instagram com seis telas para vender, com pagamento à vista, uma casa de esquina no lado mar de Tramandaí por R$ 210 mil, com fotos reais da fachada, sala, dormitórios, cozinha, banheiro, garagem e pátio. Faixas azul-marinho com detalhes dourados, logo da imobiliária e convite para o WhatsApp. Telas lado a lado para rolar.">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#0e314f;--teal:#207c8b;--gold:#d4a85c;color-scheme:light dark}
@@ -35,7 +35,7 @@ h2{font:800 84px/1.05 "Playfair Display",serif;margin:14px 0 0}
 .cta li{display:grid;grid-template-columns:60px 1fr;gap:24px;align-items:center;font:600 42px/1.3 Montserrat}
 .ok{width:60px;height:60px;border-radius:50%;background:var(--gold);display:grid;place-items:center}
 .ok svg{width:34px;height:34px}
-.fill{margin-top:34px;border:4px dashed var(--gold);border-radius:20px;padding:22px 28px;font:600 34px/1.35 Montserrat;color:var(--gold)}
+.fill{margin-top:34px;border:4px solid var(--gold);border-radius:20px;padding:22px 28px;font:600 34px/1.35 Montserrat;color:var(--gold)}
 .btn{display:inline-block;margin-top:36px;white-space:nowrap;background:var(--gold);color:var(--navy);font:800 46px Montserrat;padding:32px 56px;border-radius:999px}
 .cta .row{margin-top:auto}
 .creci{font:600 30px Montserrat;color:#d6e4ee}
@@ -49,12 +49,12 @@ h2{font:800 84px/1.05 "Playfair Display",serif;margin:14px 0 0}
  const pics = (list, cols = 1) => `<div class="pics" style="grid-template-columns:repeat(${cols},minmax(0,1fr))">${list.map(f => `<img src="fotos/${f}.jpg" alt="">`).join("")}</div>`;
  const panel = (tag, title, sub, n) => `<div class="panel"><div class="tag">${tag}</div><h2>${title}</h2>${sub ? `<p class="sub">${sub}</p>` : ""}<div class="row"><span class="tag">Imobiliária Tramandaí</span><span class="count">${n} de 6</span></div></div>`;
  const slides = [
-  ["cover", `<img class="bg" src="fotos/fachada.jpg" alt=""><div class="top"><div class="tag">Tramandaí, lado mar</div><h1>Casa de esquina à venda</h1></div><div class="bottom"><div class="price"><small>Valor</small>R$ 210 mil</div><span class="swipe">Arraste →</span></div>`],
+  ["cover", `<img class="bg" src="fotos/esquina.jpg" alt="" style="object-position:40% 60%"><div class="top"><div class="tag">Tramandaí, lado mar</div><h1>Casa de esquina à venda</h1></div><div class="bottom"><div class="price"><small>Valor</small>R$ 210 mil</div><span class="swipe">Arraste →</span></div>`],
   ["", pics(["sala"]) + panel("Por dentro", "Sala clara e espaçosa", "Piso cerâmico e boa entrada de luz.", 2)],
   ["", pics(["dormitorio-1", "dormitorio-2"]) + panel("Para a família", "2 dormitórios", "Os dois com janela e piso cerâmico.", 3)],
   ["", pics(["cozinha", "banheiro"], 2) + panel("Cozinha e banheiro", "Prontos para usar", "Banheiro com box e cozinha com espaço para os móveis.", 4)],
   ["", pics(["garagem", "patio"], 2) + panel("Do lado de fora", "Garagem e pátio", "Garagem fechada e pátio nos fundos.", 5)],
-  ["cta", `<div class="cta" style="display:flex;flex-direction:column;height:100%"><div><span class="badge"><img src="logo.png" alt="Imobiliária Tramandaí"></span></div><h2 style="margin-top:44px">Casa de esquina por R$ 210 mil</h2><ul>${["Lado mar, na Av. João de Magalhães", "2 dormitórios, sala e cozinha", "Garagem e pátio", "Em frente a uma praça"].map(t => `<li>${ok}<span>${t}</span></li>`).join("")}</ul><div class="fill">Condição de pagamento: a preencher</div><div><span class="btn">Me chame no WhatsApp</span></div><div class="row"><span class="creci">CRECI: a preencher</span><span class="count">6 de 6</span></div></div>`]
+  ["cta", `<div class="cta" style="display:flex;flex-direction:column;height:100%"><div><span class="badge"><img src="logo.png" alt="Imobiliária Tramandaí"></span></div><h2 style="margin-top:44px">Casa de esquina por R$ 210 mil</h2><ul>${["Lado mar, na Av. João de Magalhães", "2 dormitórios, sala e cozinha", "Garagem e pátio", "Em frente a uma praça", "Perto do comércio local"].map(t => `<li>${ok}<span>${t}</span></li>`).join("")}</ul><div class="fill">Pagamento à vista</div><div><span class="btn">Me chame no WhatsApp</span></div><div class="row"><span class="creci">CRECI: a preencher</span><span class="count">6 de 6</span></div></div>`]
  ];
  const strip = document.getElementById("strip");
  strip.innerHTML = slides.map(([c, h], i) => `<div class="frame"><div class="slide ${c}" id="s${i + 1}">${h}</div></div>`).join("");

@@ -1,12 +1,13 @@
 # Anúncio: casa reformada perto da lagoa (Tramandaí)
 
 ## Dados do imóvel
-- Tramandaí, perto da lagoa e do Tuia (encontros de 4x4). Lugar calmo.
-- 2 dormitórios e banheiro.
+- Tramandaí, bairro Aldeia da Lagoa, perto da lagoa e do Tuia (encontros de 4x4). Lugar calmo.
+- 2 dormitórios e banheiro. Sem garagem.
 - Reforma pronta: pintura interna e externa, marcos novos.
 - Entrada de R$ 80 mil e o comprador assume 260 parcelas de R$ 980.
 - Já financiada pelo banco. A transferência é feita pelo banco, com análise do comprador.
-- Falta: bairro, garagem, CRECI.
+- Falta: CRECI e cidades dos compradores.
+- Orçamento sugerido: R$ 25 por dia, durante 7 dias (R$ 175 no total).
 
 ## Roteiro do vídeo (vertical, 30 a 40 segundos)
 | Tempo | Cena | Texto na tela |
@@ -22,7 +23,7 @@
 Fala da cena 28 a 36 s: "A casa já é financiada. A transferência é feita direto pelo banco, com segurança. Me chama no WhatsApp que eu te explico tudo."
 
 ## Texto do anúncio
-Casa reformada em Tramandaí, perto da lagoa.
+Casa reformada na Aldeia da Lagoa, em Tramandaí.
 
 ✅ 2 dormitórios
 ✅ Pintura nova por dentro e por fora

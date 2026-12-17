@@ -1,0 +1,40 @@
+# Anúncio: casa reformada perto da lagoa (Tramandaí)
+
+## Dados do imóvel
+- Tramandaí, perto da lagoa e do Tuia (encontros de 4x4). Lugar calmo.
+- 2 dormitórios e banheiro.
+- Reforma pronta: pintura interna e externa, marcos novos.
+- Entrada de R$ 80 mil e o comprador assume 260 parcelas de R$ 980.
+- Já financiada pelo banco. A transferência é feita pelo banco, com análise do comprador.
+- Falta: bairro, garagem, CRECI.
+
+## Roteiro do vídeo (vertical, 30 a 40 segundos)
+| Tempo | Cena | Texto na tela |
+|---|---|---|
+| 0 a 3 s | Fachada, câmera andando devagar até a casa | Casa reformada perto da lagoa |
+| 3 a 8 s | Fachada inteira | Entrada de R$ 80 mil. Parcelas de R$ 980. |
+| 8 a 14 s | Detalhes da pintura externa e dos marcos novos | Pintura nova por dentro e por fora |
+| 14 a 22 s | Sala, os 2 dormitórios e o banheiro | 2 dormitórios. Pronta para morar. |
+| 22 a 28 s | Rua calma, caminho até a lagoa | Lugar calmo, perto da lagoa e do Tuia |
+| 28 a 36 s | Você falando para a câmera | Financiamento pelo banco |
+| 36 a 40 s | Tela final com logo e CRECI | Me chame no WhatsApp |
+
+Fala da cena 28 a 36 s: "A casa já é financiada. A transferência é feita direto pelo banco, com segurança. Me chama no WhatsApp que eu te explico tudo."
+
+## Texto do anúncio
+Casa reformada em Tramandaí, perto da lagoa.
+
+✅ 2 dormitórios
+✅ Pintura nova por dentro e por fora
+✅ Marcos novos
+✅ Lugar calmo, perto do Tuia
+
+💰 Entrada de R$ 80 mil
+💰 Assuma 260 parcelas de R$ 980
+🏦 Transferência do financiamento feita pelo banco, sujeita à análise de crédito.
+
+Me chame no WhatsApp e agende a sua visita.
+CRECI: (completar)
+
+Título: Casa reformada perto da lagoa
+Botão: Enviar mensagem pelo WhatsApp

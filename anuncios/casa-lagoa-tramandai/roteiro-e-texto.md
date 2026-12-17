@@ -7,7 +7,7 @@
 - Entrada de R$ 80 mil e o comprador assume 260 parcelas de R$ 980.
 - Já financiada pelo banco. A transferência é feita pelo banco, com análise do comprador.
 - Casa própria, reformada para vender. Há pressa na venda.
-- Falta: CRECI.
+- CRECI/RS 85.141.
 - Orçamento sugerido com pressa: R$ 40 por dia, durante 7 dias (R$ 280 no total). Opção mais leve: R$ 25 por dia.
 
 ## Público
@@ -44,7 +44,7 @@ Casa reformada na Aldeia da Lagoa, em Tramandaí.
 🏦 Transferência do financiamento feita pelo banco, sujeita à análise de crédito.
 
 Me chame no WhatsApp e agende a sua visita.
-CRECI: (completar)
+CRECI/RS 85.141
 
 Título: Casa reformada perto da lagoa
 Botão: Enviar mensagem pelo WhatsApp

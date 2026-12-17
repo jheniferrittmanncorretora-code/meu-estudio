@@ -6,8 +6,15 @@
 - Reforma pronta: pintura interna e externa, marcos novos.
 - Entrada de R$ 80 mil e o comprador assume 260 parcelas de R$ 980.
 - Já financiada pelo banco. A transferência é feita pelo banco, com análise do comprador.
-- Falta: CRECI e cidades dos compradores.
-- Orçamento sugerido: R$ 25 por dia, durante 7 dias (R$ 175 no total).
+- Casa própria, reformada para vender. Há pressa na venda.
+- Falta: CRECI.
+- Orçamento sugerido com pressa: R$ 40 por dia, durante 7 dias (R$ 280 no total). Opção mais leve: R$ 25 por dia.
+
+## Público
+- Localização: Rio Grande do Sul inteiro, pessoas que moram no local.
+- Idade: a partir de 25 anos (se a Meta liberar; na categoria Moradia ela pode travar).
+- Deixar a Meta encontrar o público (Advantage+), com sugestões: imóveis, casa de praia, financiamento imobiliário, off-road e 4x4.
+- Depois dos 7 dias: ver o detalhamento por região para descobrir de onde vêm as conversas.
 
 ## Roteiro do vídeo (vertical, 30 a 40 segundos)
 | Tempo | Cena | Texto na tela |

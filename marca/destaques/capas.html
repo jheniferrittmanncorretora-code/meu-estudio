@@ -1,0 +1,17 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+body{margin:0}.c{width:1080px;height:1920px;background:#0e314f;display:grid;place-items:center}
+.c svg{width:560px;height:560px}
+</style></head><body>
+<div id="list"></div>
+<script>
+const g='#d4a85c', t='#9fd0d8', s='stroke="'+g+'" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"';
+const icons={
+ "casas-a-venda":`<path d="M14 48 50 18l36 30" ${s}/><path d="M24 42v40h52V42" ${s}/><rect x="43" y="58" width="14" height="24" fill="${t}"/>`,
+ "na-chave":`<circle cx="34" cy="50" r="16" ${s}/><path d="M50 50h34M72 50v12M82 50v9" ${s}/>`,
+ "vendidos":`<circle cx="50" cy="50" r="34" ${s}/><path d="M34 51l11 11 22-24" stroke="${t}" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+ "locacao":`<rect x="22" y="18" width="40" height="64" rx="3" ${s}/><path d="M32 32h6M46 32h6M32 46h6M46 46h6" ${s}/><path d="M62 82h18V46H62" ${s}/><rect x="38" y="64" width="9" height="18" fill="${t}"/>`,
+ "clientes":`<circle cx="36" cy="38" r="11" ${s}/><circle cx="66" cy="38" r="11" ${s}/><path d="M16 80c0-14 9-22 20-22s20 8 20 22M46 80c0-14 9-22 20-22s20 8 20 22" ${s}/>`,
+ "quem-somos":`<circle cx="50" cy="50" r="34" ${s}/><circle cx="50" cy="33" r="4" fill="${t}"/><path d="M50 46v24" stroke="${t}" stroke-width="8" stroke-linecap="round"/>`
+};
+document.getElementById('list').innerHTML=Object.entries(icons).map(([k,v])=>`<div class="c" id="${k}"><svg viewBox="0 0 100 100">${v}</svg></div>`).join('');
+</script></body></html>
